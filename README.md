@@ -27,7 +27,7 @@ The application provides basic CRUD functionalities for managing employees in a 
 ## Project Demo Video
 Video link (https://drive.google.com/file/d/1G2Z3QURj6yz_Tte7X3ikcqiza0nu6rWr/view)
 
-##Images
+#Images
 
 <img width="450" alt="login" src="https://github.com/sparshshrivastava75/Spring-Boot/assets/43951895/d9ad853a-f92e-48d2-8462-6b12c48b0310">
 <img width="450" alt="registration" src="https://github.com/sparshshrivastava75/Spring-Boot/assets/43951895/9aa9d15e-9875-4722-8b5f-d7412ef5f30b">
